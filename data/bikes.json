@@ -1,10 +1,68 @@
 {
   "bikes": [
     {
-      "title": "Usato Rock Shox Rudy Ultimate XPLR – € 320",
+      "title": "Usato Specialized S-Works Tarmac SL6 Shimano 105 – € 1.890",
+      "brand": "Usato",
+      "model": "S-Works Tarmac SL6 Shimano 105",
+      "price": "1938",
+      "priceOriginal": "",
+      "year": "2021",
+      "size": "M",
+      "condition": "Molto bene",
+      "suspensionType": "",
+      "wheelSize": "",
+      "color": "Verde",
+      "gearType": "Meccanico",
+      "brakeType": "Disco",
+      "frameMaterial": "Carbonio",
+      "description": "Bici ben tenuta e sempre tagliandata, colore è Goss Supernova Chameleon Sworks sfumature dal verde petrolio al viola a seconda della luce",
+      "url": "https://buycycle.com/it-it/product/tarmac-shimano-dura-ace-di2-62477",
+      "id": "tarmac-shimano-dura-ace-di2-62477",
+      "imageUrls": [
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-0.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-1.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-2.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-3.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-4.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-5.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-6.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/tarmac-shimano-dura-ace-di2-62477-7.webp"
+      ]
+    },
+    {
+      "title": "Usato Scott Scale 940 2024 – € 1.350",
+      "brand": "Usato",
+      "model": "Scale 940 2024",
+      "price": "1799",
+      "priceOriginal": "",
+      "year": "2024",
+      "size": "M",
+      "condition": "Molto bene",
+      "suspensionType": "hardtail",
+      "wheelSize": "29",
+      "color": "Nero",
+      "gearType": "Meccanico",
+      "brakeType": "Disco",
+      "frameMaterial": "Carbonio",
+      "description": "Garage custodito\nBici tenuta Benissimo ,\npurtroppo rimasta in garage inutilizzata .\nnessun lavoro da fare ,pronta per essere usata .",
+      "url": "https://buycycle.com/it-it/product/scale-940-2024-95048",
+      "id": "scale-940-2024-95048",
+      "imageUrls": [
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-0.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-1.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-2.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-3.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-4.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-5.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-6.webp",
+        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/scale-940-2024-95048-7.webp"
+      ]
+    },
+    {
+      "title": "Usato Rock Shox Rudy Ultimate XPLR – € 299",
       "brand": "Usato",
       "model": "Rudy Ultimate XPLR",
-      "price": "341",
+      "price": "318",
       "priceOriginal": "",
       "year": "2025",
       "size": "",
@@ -28,7 +86,7 @@
       ]
     },
     {
-      "title": "Usato Specialized S-WORKS TARMAC SL6 DISC ULTEGRA Di2 2020 – € 2.900",
+      "title": "Usato Specialized S-WORKS TARMAC SL6 DISC ULTEGRA Di2 2020 – € 2.790",
       "brand": "Usato",
       "model": "S-WORKS TARMAC SL6 DISC ULTEGRA Di2 2020",
       "price": "12500",
@@ -113,7 +171,7 @@
       ]
     },
     {
-      "title": "Usato Trek Émonda SL 6 2020 – € 1.100",
+      "title": "Usato Trek Émonda SL 6 2020 – € 900",
       "brand": "Usato",
       "model": "Émonda SL 6 2020",
       "price": "2491",
@@ -171,7 +229,7 @@
       ]
     },
     {
-      "title": "Usato Lee Cougan Crossfire Trail 2026 Shimano XT Di2 – € 4.200",
+      "title": "Usato Lee Cougan Crossfire Trail 2026 Shimano XT Di2 – € 4.100",
       "brand": "Usato",
       "model": "Crossfire Trail 2026 Shimano XT Di2",
       "price": "5900",
@@ -200,7 +258,7 @@
       ]
     },
     {
-      "title": "Usato Cannondale Scalpel HT Carbon 2 2024 – € 3.100",
+      "title": "Usato Cannondale Scalpel HT Carbon 2 2024 – € 2.890",
       "brand": "Usato",
       "model": "Scalpel HT Carbon 2 2024",
       "price": "5280",
@@ -254,35 +312,6 @@
         "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/leecougan-custom-43699-4.webp",
         "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/leecougan-custom-43699-5.webp",
         "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/leecougan-custom-43699-6.webp"
-      ]
-    },
-    {
-      "title": "Usato Fox Factory – € 1.100",
-      "brand": "Usato",
-      "model": "Factory",
-      "price": "1",
-      "priceOriginal": "",
-      "year": "2026",
-      "size": "",
-      "condition": "Nuova",
-      "suspensionType": "",
-      "wheelSize": "",
-      "color": "Nero",
-      "gearType": "",
-      "brakeType": "",
-      "frameMaterial": "",
-      "description": "Forcella smontata da bici nuova, completamente pellicolata ma mai usata, solo esposizione.\nSegnala questo prodotto come sospetto",
-      "url": "https://buycycle.com/it-it/product/suspension-fork-fox-factory-9",
-      "id": "suspension-fork-fox-factory-9",
-      "imageUrls": [
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-0.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-1.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-2.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-3.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-4.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-5.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-6.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/suspension-fork-fox-factory-9-7.webp"
       ]
     },
     {
@@ -342,36 +371,7 @@
         "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/hightower-r-carbon-c-29-2019-68315-6.webp",
         "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/hightower-r-carbon-c-29-2019-68315-7.webp"
       ]
-    },
-    {
-      "title": "Usato Focus JAM² SL 9.9 2023 – € 3.499",
-      "brand": "Usato",
-      "model": "JAM² SL 9.9 2023",
-      "price": "8999",
-      "priceOriginal": "",
-      "year": "2023",
-      "size": "M",
-      "condition": "Molto bene",
-      "suspensionType": "Doppia sospensione",
-      "wheelSize": "29",
-      "color": "Nero",
-      "gearType": "Meccanico",
-      "brakeType": "Disco",
-      "frameMaterial": "Carbonio",
-      "description": "Basso chilometraggio\nBICI PERFETTA IN TUTTO, MAI UTILIZZATA NEL BOSCO, ANCORA ADESIVI ORIGINALI, MENO DI 1700KM, PERFETTA IN TUTTO",
-      "url": "https://buycycle.com/it-it/product/jam2-sl-99-2023-66422",
-      "id": "jam2-sl-99-2023-66422",
-      "imageUrls": [
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-0.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-1.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-2.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-3.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-4.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-5.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-6.webp",
-        "https://raw.githubusercontent.com/silverstudiodm/aprebike-media/main/images/jam2-sl-99-2023-66422-7.webp"
-      ]
     }
   ],
-  "updated": "2026-11-25T17:23:58.432Z"
+  "updated": "2026-12-28T16:49:39.358Z"
 }
